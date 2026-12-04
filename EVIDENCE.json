@@ -1,0 +1,62 @@
+{
+ "sku": "CAIN-A75-006",
+ "product": "Swarm Delegation Audit",
+ "status": "DELIVERABLE",
+ "evidence_class": "LIVE",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-006, 1 record(s), verdicts ['SOUND'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/findings.json",
+   "sha256": "810f036a0052c33bab388c7e89c0d34a06141448cf3bf8be75d343b1a480a4f5",
+   "bytes": 19598
+  },
+  {
+   "file": "sample/manifest.json",
+   "sha256": "9d8b646c65688d86427d55e94b8653233f3db49f2335c0386c0212da6a50a7e4",
+   "bytes": 743
+  },
+  {
+   "file": "sample/report.md",
+   "sha256": "54f41acefc69b502cfc3abf7bd9188d97e1ce669a49c098745be552a4da052d4",
+   "bytes": 2470
+  },
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "7694e23a282e6ff8c864ec3d50bd0d53b1663cabbc18e333c70c0e6003e77c24",
+   "bytes": 557
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "503365f4dfa443820b48f661a25a351fd9c479253c5449271c334e941e6b8ca7",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "740c480da5f03f42da95d3b1345476693e7e4cf55666c5de1a3e4bf68e9d0e3c",
+   "bytes": 1212
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "65fd5f50356d342f272ea17555648380648dd2c450155f976a82bd1d63f24af5",
+   "bytes": 13741
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "af47ac49c69a10b1eb7d4322f2d284970778c66cc171f09ed63f8be4fff56b25",
+   "bytes": 12467
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}
